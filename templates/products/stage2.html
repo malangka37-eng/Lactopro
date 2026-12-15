@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LactoPro - STAGE 2 | 6 - 12 Months</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-dark: #061c38;
+      --navy-mid: #0b2d5c;
+      --gold-bright: #f5b82e;
+      --gold-soft: #f7c952;
+      --gold-border: #d99b26;
+      --cream-bar: #f5d387;
+      --text-white: #ffffff;
+      --row-alt: #082347;
+      --row-main: #05172e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #030e1c;
+      font-family: 'Poppins', sans-serif;
+      color: var(--text-white);
+      display: flex;
+      justify-content: center;
+      padding: 20px 10px;
+    }
+
+    .label-sheet {
+      width: 100%;
+      max-width: 920px;
+      background: radial-gradient(circle at 50% 0%, #103b76 0%, var(--navy-dark) 52%, #041122 100%);
+      border: 2px solid var(--gold-border);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+      overflow: hidden;
+    }
+
+    .urdu {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      direction: rtl;
+      line-height: 2.1;
+    }
+
+    /* Header */
+    .brand-header {
+      text-align: center;
+      padding: 22px 20px 14px;
+    }
+
+    .brand-logo {
+      font-size: 4.2rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: var(--gold-bright);
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.5);
+      line-height: 1.05;
+    }
+
+    .brand-logo span.pro {
+      font-weight: 700;
+    }
+
+    .brand-tagline {
+      margin-top: 4px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      color: var(--text-white);
+      text-transform: uppercase;
+    }
+
+    /* Stage Banner */
+    .stage-banner {
+      background: linear-gradient(90deg, #e5a31d 0%, var(--gold-bright) 50%, #e5a31d 100%);
+      color: #061830;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      padding: 6px 16px;
+      font-weight: 700;
+      border-top: 1px solid #ffe08a;
+      border-bottom: 1px solid #8c5e08;
+    }
+
+    .stage-banner .en-stage {
+      font-size: 1.35rem;
+      letter-spacing: 0.6px;
+    }
+
+    .stage-banner .divider {
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .stage-banner .ur-stage {
+      font-size: 1.15rem;
+      line-height: 1.6;
+    }
+
+    /* Important Notice */
+    .important-notice {
+      padding: 12px 24px 10px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #f3f7fc;
+    }
+
+    .important-notice .notice-title {
+      color: var(--gold-bright);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    /* Section Headings */
+    .section-heading {
+      text-align: center;
+      color: var(--gold-bright);
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin: 10px 0 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-heading .ur-heading {
+      font-size: 1.25rem;
+      line-height: 1.7;
+    }
+
+    /* Ingredients Box */
+    .ingredients-box {
+      margin: 0 18px 10px;
+      padding: 12px 16px;
+      border: 1.5px solid var(--gold-bright);
+      border-radius: 10px;
+      background: rgba(5, 22, 46, 0.72);
+    }
+
+    .ingredients-en {
+      font-size: 0.86rem;
+      line-height: 1.48;
+      color: #ffffff;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+
+    .ingredients-ur {
+      font-size: 0.88rem;
+      line-height: 2.05;
+      color: #f5f8fc;
+      text-align: right;
+    }
+
+    /* Allergen Pill */
+    .allergen-pill {
+      margin: 8px auto 6px;
+      max-width: 760px;
+      background: var(--cream-bar);
+      color: #071930;
+      border-radius: 999px;
+      padding: 4px 18px;
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .license-note {
+      text-align: center;
+      font-size: 0.78rem;
+      color: #e6ecf5;
+      margin-bottom: 4px;
+    }
+
+    .allergy-warning {
+      text-align: center;
+      color: var(--gold-bright);
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      padding: 0 12px;
+    }
+
+    /* Composition Table */
+    .table-wrapper {
+      margin: 0 14px;
+      border: 1.5px solid var(--gold-border);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+
+    thead th {
+      background: linear-gradient(180deg, #f8c646 0%, #e3a21b 100%);
+      color: #061830;
+      font-weight: 700;
+      padding: 7px 10px;
+      border: 1px solid #8a5c06;
+      text-align: center;
+    }
+
+    thead th.left-align {
+      text-align: left;
+      padding-left: 14px;
+    }
+
+    tbody tr:nth-child(odd) {
+      background-color: var(--row-main);
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: var(--row-alt);
+    }
+
+    tbody td {
+      padding: 4.5px 10px;
+      border: 1px solid rgba(217, 155, 38, 0.35);
+      vertical-align: middle;
+    }
+
+    td.nutrient-en {
+      font-weight: 600;
+      color: #ffffff;
+      padding-left: 14px;
+      width: 34%;
+    }
+
+    td.nutrient-en.sub-item {
+      padding-left: 34px;
+      font-weight: 500;
+    }
+
+    td.nutrient-ur {
+      text-align: center;
+      color: #f3f7fc;
+      width: 24%;
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 0.78rem;
+      line-height: 1.75;
+    }
+
+    td.unit-col {
+      text-align: center;
+      color: var(--gold-soft);
+      font-weight: 600;
+      width: 12%;
+    }
+
+    td.val-col {
+      text-align: center;
+      font-weight: 700;
+      color: #ffffff;
+      width: 15%;
+    }
+
+    /* Probiotic & Scoop Footer Box */
+    .composition-footer {
+      margin: 8px 14px 12px;
+      text-align: center;
+    }
+
+    .probiotic-line {
+      color: var(--gold-bright);
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .scoop-line {
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Storage Section */
+    .storage-banner {
+      background: linear-gradient(90deg, #e5a31d 0%, var(--gold-bright) 50%, #e5a31d 100%);
+      color: #061830;
+      text-align: center;
+      padding: 5px 16px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .storage-text {
+      padding: 12px 24px 14px;
+      text-align: center;
+      font-size: 0.92rem;
+      color: #f5f8fc;
+    }
+
+    /* Bottom Bar */
+    .bottom-bar {
+      background: var(--cream-bar);
+      color: #061830;
+      padding: 6px 16px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .bottom-bar .ur-bottom {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      font-weight: 700;
+    }
+
+    @media (max-width: 640px) {
+      .brand-logo {
+        font-size: 2.8rem;
+      }
+      .stage-banner .en-stage {
+        font-size: 1rem;
+      }
+      table {
+        font-size: 0.76rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="label-sheet">
+    <!-- Brand Header -->
+    <header class="brand-header">
+      <div class="brand-logo">Lacto<span class="pro">Pro</span></div>
+      <div class="brand-tagline">AN INTERNATIONAL STANDARD OF NUTRITION</div>
+    </header>
+
+    <!-- Stage Banner -->
+    <div class="stage-banner">
+      <span class="en-stage">STAGE 2 | 6 - 12 Months</span>
+      <span class="divider">|</span>
+      <span class="ur-stage urdu">٦ سے ١٢ ماہ</span>
+    </div>
+
+    <!-- Important Notice -->
+    <div class="important-notice urdu">
+      <span class="notice-title">ضروری اطلاع:</span>
+      ماں کا دودھ آپ کے بچے کے لیے بہترین غذا ہے۔ یہ آپ کے بچے کو اسہال اور دوسری بیماریوں سے بچاتا ہے۔ لہٰذا جب تک ممکن ہو ماں بچے کو اپنا دودھ پلانا جاری رکھے۔ انفینٹ فارمولا استعمال کروانے سے پہلے اپنے ماہر صحت (ہیلتھ پروفیشنل) سے مشورہ کریں۔
+    </div>
+
+    <!-- Ingredients Heading -->
+    <div class="section-heading">
+      <span class="ur-heading urdu">غذائی اجزاء</span>
+      <span>|</span>
+      <span>INGREDIENTS</span>
+    </div>
+
+    <!-- Ingredients Box -->
+    <div class="ingredients-box">
+      <p class="ingredients-en">
+        Skimmed Milk, Vegetable Oils (Palm Olein Oil, Low Erucic Rapeseed Oil, Sunflower Oil), Maltodextrin, Whey Powder, Lactose, Minerals (Calcium, Sodium, Potassium, Phosphate, Magnesium, Chloride, Iron, Zinc, Copper, Iodine, Selenium), Emulsifier (Soya Lecithin), Vitamins (A, C, D3, E, K1, B1, B2, B3, B5, B6, B7, B9, B12), Fish Oil high in DHA, Taurine, Probiotic (Limosilactobacillus reuteri culture (DSM 17938)*), Inositol.
+      </p>
+      <p class="ingredients-ur urdu">
+        سکمڈ ملک، ویجیٹیبل آئلز (پام اولئین آئل، لو ایروسک ریپ سیڈ آئل، سن فلاور آئل)، مالٹوڈیکسٹرن، وے پاؤڈر، لیکٹوز، منرلز (کیلشیم، سوڈیم، پوٹشیم، فاسفیٹ، میگنیشیم، کلورائیڈ، آئرن، زنک، کاپر، آئیوڈین، سیلینیم)، ایملسیفائر (سویا لیسیتھن)، وٹامنز (DHA (A, C, D3, E, K1, B1, B2, B3, B5, B6, B7, B9, B12) سے بھرپور فش آئل، ٹارین، پروبائیوٹک (ڈٹموسيلايكتوبسيلس روٹیری کلچر 1793DSM)*)، انوسیٹول۔
+      </p>
+    </div>
+
+    <!-- Allergen & Warning Notes -->
+    <div class="allergen-pill">
+      <span>Allergens: Contains Milk, Soya and Fish Oil</span>
+      <span>|</span>
+      <span class="urdu" style="font-size: 0.78rem; line-height: 1.5;">الرجنز: ملک، سویا اور فش آئل شامل ہیں</span>
+    </div>
+
+    <div class="license-note">*Under license from BioGaia AB</div>
+
+    <div class="allergy-warning urdu">
+      ایسے بچوں کے لیے استعمال نہ کریں جنہیں ان اجزاء سے الرجی ہو۔
+    </div>
+
+    <!-- Average Composition Heading -->
+    <div class="section-heading">
+      <span class="ur-heading urdu">غذائی معلومات</span>
+      <span>|</span>
+      <span>Average Composition</span>
+    </div>
+
+    <!-- Nutrition Table -->
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th class="left-align">Average Composition</th>
+            <th></th>
+            <th>Unit</th>
+            <th>Per 100g of Powder</th>
+            <th>Per 100ml of Prepared Formula</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="nutrient-en">Energy</td>
+            <td class="nutrient-ur">توانائی / الرجی</td>
+            <td class="unit-col">kcal</td>
+            <td class="val-col">487.3</td>
+            <td class="val-col">67</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Protein</td>
+            <td class="nutrient-ur">پروٹین</td>
+            <td class="unit-col">g</td>
+            <td class="val-col">15.5</td>
+            <td class="val-col">2</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Carbohydrates</td>
+            <td class="nutrient-ur">کاربوہائیڈریٹس</td>
+            <td class="unit-col">g</td>
+            <td class="val-col">57.5</td>
+            <td class="val-col">8</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Fat</td>
+            <td class="nutrient-ur">چکنائی</td>
+            <td class="unit-col">g</td>
+            <td class="val-col">21.7</td>
+            <td class="val-col">3</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en sub-item">of which Saturated Fatty Acids</td>
+            <td class="nutrient-ur">جس میں سے سیچوریٹڈ فیٹی ایسڈز</td>
+            <td class="unit-col">g</td>
+            <td class="val-col">5.32</td>
+            <td class="val-col">1</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en sub-item">of which Trans Fatty Acids</td>
+            <td class="nutrient-ur">جس میں سے ٹرانس فیٹی ایسڈز</td>
+            <td class="unit-col">g</td>
+            <td class="val-col">0</td>
+            <td class="val-col">0</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Linoleic Acid</td>
+            <td class="nutrient-ur">لینولک ایسڈ</td>
+            <td class="unit-col">g</td>
+            <td class="val-col">4.5</td>
+            <td class="val-col">0.6</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Alpha-Linolenic Acid</td>
+            <td class="nutrient-ur">الفا لینولینک ایسڈ</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">500</td>
+            <td class="val-col">69</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">DHA</td>
+            <td class="nutrient-ur">ڈی ایچ اے</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">22</td>
+            <td class="val-col">3</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Sodium</td>
+            <td class="nutrient-ur">سوڈیم</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">280</td>
+            <td class="val-col">39</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Potassium</td>
+            <td class="nutrient-ur">پوٹاشیم</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">670</td>
+            <td class="val-col">93</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Chloride</td>
+            <td class="nutrient-ur">کلورائیڈ</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">375</td>
+            <td class="val-col">52</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Calcium</td>
+            <td class="nutrient-ur">کیلشیم</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">606</td>
+            <td class="val-col">84</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Phosphorus</td>
+            <td class="nutrient-ur">فاسفورس</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">390</td>
+            <td class="val-col">54</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Magnesium</td>
+            <td class="nutrient-ur">میگنیشیم</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">60</td>
+            <td class="val-col">8</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin A</td>
+            <td class="nutrient-ur">وٹامن اے</td>
+            <td class="unit-col">µg RE</td>
+            <td class="val-col">550</td>
+            <td class="val-col">76</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin D</td>
+            <td class="nutrient-ur">وٹامن ڈی</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">9</td>
+            <td class="val-col">1.2</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin E</td>
+            <td class="nutrient-ur">وٹامن ای</td>
+            <td class="unit-col">mg TE</td>
+            <td class="val-col">4.6</td>
+            <td class="val-col">1</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin K1</td>
+            <td class="nutrient-ur">وٹامن کے1</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">45</td>
+            <td class="val-col">6</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin C</td>
+            <td class="nutrient-ur">وٹامن سی</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">75</td>
+            <td class="val-col">10.4</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin B1 (Thiamin)</td>
+            <td class="nutrient-ur">وٹامن بی1 (تھایامین)</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">0.6</td>
+            <td class="val-col">0.08</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin B2 (Riboflavin)</td>
+            <td class="nutrient-ur">وٹامن بی2 (رائبوفلاوین)</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">1.2</td>
+            <td class="val-col">0.2</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Niacin (PP)</td>
+            <td class="nutrient-ur">نیاسین (PP)</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">9.5</td>
+            <td class="val-col">0.76</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin B6</td>
+            <td class="nutrient-ur">وٹامن بی6</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">0.59</td>
+            <td class="val-col">0.08</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Folic acid</td>
+            <td class="nutrient-ur">فولک ایسڈ</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">85</td>
+            <td class="val-col">11.8</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Pantothenic Acid</td>
+            <td class="nutrient-ur">پینٹوتھینک ایسڈ</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">7.2</td>
+            <td class="val-col">1</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Vitamin B12</td>
+            <td class="nutrient-ur">وٹامن بی12</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">1.1</td>
+            <td class="val-col">0.15</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Biotin</td>
+            <td class="nutrient-ur">بایوٹین</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">34</td>
+            <td class="val-col">4.7</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Choline</td>
+            <td class="nutrient-ur">کولین</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">80</td>
+            <td class="val-col">11</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Inositol</td>
+            <td class="nutrient-ur">انوسیٹول</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">45</td>
+            <td class="val-col">6.2</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Taurine</td>
+            <td class="nutrient-ur">ٹارین</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">40</td>
+            <td class="val-col">5.5</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Iron</td>
+            <td class="nutrient-ur">آئرن</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">6.8</td>
+            <td class="val-col">1</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Iodine</td>
+            <td class="nutrient-ur">آئیوڈین</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">120</td>
+            <td class="val-col">16.6</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Copper</td>
+            <td class="nutrient-ur">کالر</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">0.2</td>
+            <td class="val-col">0.03</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Zinc</td>
+            <td class="nutrient-ur">زنک</td>
+            <td class="unit-col">mg</td>
+            <td class="val-col">5.5</td>
+            <td class="val-col">0.8</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Manganese</td>
+            <td class="nutrient-ur">میگنیز</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">40</td>
+            <td class="val-col">5.5</td>
+          </tr>
+          <tr>
+            <td class="nutrient-en">Selenium</td>
+            <td class="nutrient-ur">سیلینیم</td>
+            <td class="unit-col">µg</td>
+            <td class="val-col">20</td>
+            <td class="val-col">2.8</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Probiotic & Scoop Size -->
+    <div class="composition-footer">
+      <div class="probiotic-line">Probiotics (Limosilactobacillus reuteri culture): 9.0 x 10⁶ cfu/g</div>
+      <div class="scoop-line urdu">پیمانے کا سائز: 4.61 گرام : 100 ملی لیٹر = 13.84 گرام پاؤڈر + 90 ملی لیٹر پانی</div>
+    </div>
+
+    <!-- Storage Instructions -->
+    <div class="storage-banner">
+      <span class="urdu" style="line-height: 1.65;">سٹوریج سے متعلق ہدایات</span>
+      <span>|</span>
+      <span>STORAGE INSTRUCTIONS</span>
+    </div>
+
+    <div class="storage-text urdu">
+      ہر مرتبہ استعمال کے بعد تھیلی کو اچھی طرح بند رکھیں۔ جار کو خشک اور ٹھنڈی جگہ پر رکھیں۔ دھوپ اور زیادہ درجہ حرارت پر نہ رکھیں۔ ڈبے پر درج شدہ میعاد ختم ہونے کی تاریخ سے قبل استعمال کریں۔ تھیلی کھولنے کے بعد 3 ہفتے کے اندر استعمال کر لیں۔
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+      <span>MOTHER'S MILK IS THE BEST FOR A CHILD</span>
+      <span>|</span>
+      <span class="ur-bottom">ماں کا دودھ بچے کے لیے بہترین ہے</span>
+    </div>
+  </div>
+</body>
+</html>
