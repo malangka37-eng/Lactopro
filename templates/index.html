@@ -3,117 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102b46">
-<link rel="manifest" href="{{ url_for('static', filename='manifest.webmanifest') }}">
-<link rel="icon" href="{{ url_for('static', filename='images/app-icon.svg') }}">
-<meta name="description" content="Discover LactoPro, a sunrise-inspired nutrition brand.">
 <title>LactoPro | A Brighter Tomorrow</title>
-<link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f9fc;color:#142d49}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:white}
+.logo{font-size:27px;font-weight:bold;color:#173b60}
+.logo span{color:#e6a52c}
+nav a{margin-left:18px;text-decoration:none;color:#173b60;font-weight:bold}
+.hero{padding:90px 8%;text-align:center;background:linear-gradient(135deg,#e8f3ff,#fff4d9)}
+h1{font-size:clamp(38px,7vw,68px);margin:10px}
+.hero p{font-size:19px;line-height:1.7}
+.btn{display:inline-block;padding:14px 27px;background:#173b60;color:white;text-decoration:none;border-radius:7px;margin:12px}
+section{text-align:center;padding:55px 7%}
+.products{display:flex;justify-content:center;gap:25px;flex-wrap:wrap}
+.card{background:white;padding:30px;border-radius:15px;max-width:300px;box-shadow:0 5px 25px #142d4915}
+.card h3{color:#173b60}
+footer{background:#142d49;color:white;text-align:center;padding:25px}
+</style>
 </head>
 <body>
-
-<div class="topbar" data-en="A brighter tomorrow starts today." data-ur="روشن کل کا آغاز آج سے ہوتا ہے۔">A brighter tomorrow starts today.</div>
-
-<header class="header">
-  <a class="brand" href="#home"><img src="{{ url_for('static',filename='images/logo.png') }}" alt="LactoPro Logo"></a>
-  <nav id="navigation">
-    <a href="#home" data-en="Home" data-ur="ہوم">Home</a>
-    <a href="#about" data-en="Our Story" data-ur="ہمارا تعارف">Our Story</a>
-    <a href="#products" data-en="Products" data-ur="مصنوعات">Products</a>
-    <a href="#quality" data-en="Our Values" data-ur="ہمارے اصول">Our Values</a>
-    <a href="#contact" data-en="Contact" data-ur="رابطہ">Contact</a>
-  </nav>
-  <div class="header-actions">
-    <button id="lang" class="language">اردو</button>
-    <a class="header-cta" href="#contact" data-en="Get in touch ↗" data-ur="رابطہ کریں ↗">Get in touch ↗</a>
-    <button id="menu" class="menu-button" aria-label="Open menu">☰</button>
-  </div>
+<header>
+<div class="logo">☀ LACTO<span>PRO</span></div>
+<nav><a href="/">Home</a><a href="#products">Products</a><a href="#about">About</a></nav>
 </header>
-
-<main>
-<section class="hero" id="home">
-  <div class="hero-content">
-    <span class="eyebrow" data-en="WELCOME TO LACTOPRO" data-ur="لیکٹو پرو میں خوش آمدید">WELCOME TO LACTOPRO</span>
-    <h1 data-en="A brighter beginning. A better <span>tomorrow.</span>" data-ur="ایک روشن آغاز۔ ایک بہتر <span>کل۔</span>">A brighter beginning. A better <span>tomorrow.</span></h1>
-    <p data-en="Discover a brand built around care, quality and a brighter vision for the future." data-ur="ایک ایسے برانڈ کو جانیں جو خیال، معیار اور روشن مستقبل کے وژن کے ساتھ بنایا گیا ہے۔">Discover a brand built around care, quality and a brighter vision for the future.</p>
-    <div class="hero-buttons">
-      <a class="primary-button" href="#products" data-en="Explore our products ↗" data-ur="ہماری مصنوعات دیکھیں ↗">Explore our products ↗</a>
-      <a class="text-button" href="#about" data-en="Discover our story →" data-ur="ہمارا تعارف →">Discover our story →</a>
-    </div>
-    <div class="hero-note"><span class="note-dot"></span><span data-en="Inspired by a brighter future" data-ur="روشن مستقبل سے متاثر">Inspired by a brighter future</span></div>
-  </div>
-  <div class="hero-visual">
-    <div class="visual-circle"></div>
-    <div class="sunrise-sun"></div>
-    <div class="sunrise-hill hill-one"></div>
-    <div class="sunrise-hill hill-two"></div>
-    <div class="visual-brand">LACTO<span>PRO</span></div>
-    <div class="visual-caption" data-en="A NEW DAY. A NEW POSSIBILITY." data-ur="نیا دن۔ نئی امید۔">A NEW DAY. A NEW POSSIBILITY.</div>
-    <div class="floating-seal">SUNRISE<br>EDITION<br>2027</div>
-  </div>
-</section>
-
-<div class="trust-strip">
-  <div><strong>01</strong><span data-en="A brand with a vision" data-ur="ایک وژن رکھنے والا برانڈ">A brand with a vision</span></div>
-  <div><strong>02</strong><span data-en="Commitment to quality" data-ur="معیار سے وابستگی">Commitment to quality</span></div>
-  <div><strong>03</strong><span data-en="Care in every detail" data-ur="ہر تفصیل میں خیال">Care in every detail</span></div>
+<div class="hero">
+<div style="font-size:65px">🌅</div>
+<h1>A Brighter Tomorrow</h1>
+<p>Welcome to LactoPro<br>Nutrition information for every stage of early life.</p>
+<a class="btn" href="#products">Explore Products</a>
 </div>
-
-<section class="story section" id="about">
-  <div class="section-label" data-en="THE LACTOPRO STORY" data-ur="لیکٹو پرو کی کہانی">THE LACTOPRO STORY</div>
-  <div class="story-grid">
-    <div><h2 data-en="More than a name.<br><span>A promise of care.</span>" data-ur="صرف ایک نام نہیں۔<br><span>خیال کا ایک وعدہ۔</span>">More than a name.<br><span>A promise of care.</span></h2></div>
-    <div><p data-en="LactoPro is a growing brand with a simple vision: to build trust through thoughtful products, clear information and a commitment to quality." data-ur="لیکٹو پرو ایک ابھرتا ہوا برانڈ ہے جس کا سادہ وژن ہے: معیاری مصنوعات، واضح معلومات اور معیار سے وابستگی کے ذریعے اعتماد قائم کرنا۔">LactoPro is a growing brand with a simple vision: to build trust through thoughtful products, clear information and a commitment to quality.</p><a href="#quality" class="under-link" data-en="What we believe in ↗" data-ur="ہمارے اصول ↗">What we believe in ↗</a></div>
-  </div>
-</section>
-
-<section class="products section" id="products">
-  <div class="section-label" data-en="DISCOVER LACTOPRO" data-ur="لیکٹو پرو کو جانیں">DISCOVER LACTOPRO</div>
-  <div class="section-heading"><h2 data-en="Made with care.<br><span>Presented with pride.</span>" data-ur="خیال کے ساتھ تیار۔<br><span>فخر کے ساتھ پیش۔</span>">Made with care.<br><span>Presented with pride.</span></h2><p data-en="Explore our brand and product information." data-ur="ہمارے برانڈ اور مصنوعات کی معلومات دیکھیں۔">Explore our brand and product information.</p></div>
-  <div class="product-stage-links" style="display:flex;gap:15px;flex-wrap:wrap;margin:25px 0">
-  <a class="primary-button" href="/products/stage1">LactoPro Stage 1 ↗</a>
-  <a class="primary-button" href="/products/stage2">LactoPro Stage 2 ↗</a>
+<section id="products">
+<h2>Our Products</h2>
+<div class="products">
+<div class="card"><h3>LactoPro Stage 1</h3><p>Starter infant formula</p><a class="btn" href="/products/stage1">Explore</a></div>
+<div class="card"><h3>LactoPro Stage 2</h3><p>Follow-on formula</p><a class="btn" href="/products/stage2">Explore</a></div>
 </div>
-<div class="product-grid">
-    <article class="product-card">
-      <div class="product-image"><div class="pack-shape"><div class="pack-sun">☀</div><b>LACTO<br><span>PRO</span></b><small>PRODUCT RANGE</small></div></div>
-      <div class="product-info"><span class="product-category" data-en="OUR COLLECTION" data-ur="ہمارا مجموعہ">OUR COLLECTION</span><h3 data-en="LactoPro Products" data-ur="لیکٹو پرو مصنوعات">LactoPro Products</h3><p data-en="Product details and verified packaging information will be published here." data-ur="مصنوعات کی تفصیلات اور تصدیق شدہ پیکنگ کی معلومات یہاں شائع کی جائیں گی۔">Product details and verified packaging information will be published here.</p><span class="coming" data-en="DETAILS COMING SOON" data-ur="تفصیلات جلد دستیاب ہوں گی">DETAILS COMING SOON</span></div>
-    </article>
-    <article class="product-card secondary-card">
-      <div class="secondary-art"><span>☀</span><b data-en="A brighter<br>brand experience." data-ur="ایک روشن<br>برانڈ تجربہ۔">A brighter<br>brand experience.</b></div>
-      <div class="product-info"><span class="product-category" data-en="OUR VISION" data-ur="ہمارا وژن">OUR VISION</span><h3 data-en="The Sunrise Collection" data-ur="سن رائز کلیکشن">The Sunrise Collection</h3><p data-en="A distinctive identity inspired by optimism, care and new beginnings." data-ur="امید، خیال اور نئے آغاز سے متاثر ایک منفرد شناخت۔">A distinctive identity inspired by optimism, care and new beginnings.</p><span class="coming" data-en="DISCOVER OUR BRAND" data-ur="ہمارا برانڈ جانیں">DISCOVER OUR BRAND</span></div>
-    </article>
-  </div>
-  <p class="disclaimer" data-en="Product suitability, ingredients and nutritional information must always be checked on the verified product label. For infant feeding decisions, consult a qualified healthcare professional." data-ur="مصنوعات کی موزونیت، اجزاء اور غذائی معلومات ہمیشہ تصدیق شدہ لیبل پر دیکھیں۔ بچوں کی خوراک کے فیصلوں کے لیے مستند طبی ماہر سے مشورہ کریں۔">Product suitability, ingredients and nutritional information must always be checked on the verified product label. For infant feeding decisions, consult a qualified healthcare professional.</p>
 </section>
-
-<section class="values section" id="quality">
-  <div class="section-label" data-en="WHAT GUIDES US" data-ur="ہمارے رہنما اصول">WHAT GUIDES US</div>
-  <h2 data-en="Our values shape <span>our journey.</span>" data-ur="ہمارے اصول <span>ہمارا سفر بناتے ہیں۔</span>">Our values shape <span>our journey.</span></h2>
-  <div class="value-grid">
-    <div class="value-card"><span>✳</span><h3 data-en="Quality" data-ur="معیار">Quality</h3><p data-en="A commitment to clear standards and responsible product information." data-ur="واضح معیار اور ذمہ دارانہ مصنوعات کی معلومات سے وابستگی۔">A commitment to clear standards and responsible product information.</p></div>
-    <div class="value-card"><span>♡</span><h3 data-en="Care" data-ur="خیال">Care</h3><p data-en="Putting people, families and customer needs at the heart of our approach." data-ur="لوگوں، خاندانوں اور صارفین کی ضروریات کو اپنی ترجیح بنانا۔">Putting people, families and customer needs at the heart of our approach.</p></div>
-    <div class="value-card"><span>☀</span><h3 data-en="Progress" data-ur="ترقی">Progress</h3><p data-en="Building a brighter brand through learning, improvement and innovation." data-ur="سیکھنے، بہتری اور جدت کے ذریعے ایک روشن برانڈ بنانا۔">Building a brighter brand through learning, improvement and innovation.</p></div>
-  </div>
-</section>
-
-<section class="contact section" id="contact">
-  <div class="contact-sun">☀</div>
-  <div class="section-label" data-en="LET'S CONNECT" data-ur="آئیے رابطہ کریں">LET'S CONNECT</div>
-  <h2 data-en="Every great connection<br>starts with <span>hello.</span>" data-ur="ہر اچھے تعلق کا آغاز<br><span>سلام</span> سے ہوتا ہے۔">Every great connection<br>starts with <span>hello.</span></h2>
-  <p data-en="We look forward to hearing from you." data-ur="ہم آپ کے پیغام کے منتظر ہیں۔">We look forward to hearing from you.</p>
-  <div class="contact-links">
-    <a class="primary-button" href="https://wa.me/923087626476" target="_blank" rel="noopener">WhatsApp ↗</a>
-    <a class="text-button" href="mailto:janb13430@gmail.com">Email ↗</a>
-  </div>
-  <p>+92 308 7626476</p>
-  <p>janb13430@gmail.com</p>
-</section>
-</main>
-
-<footer><a class="footer-brand" href="#home"><img src="{{ url_for('static',filename='images/logo.png') }}" alt="LactoPro"></a><p data-en="A brighter beginning. A better tomorrow." data-ur="ایک روشن آغاز۔ ایک بہتر کل۔">A brighter beginning. A better tomorrow.</p><small>© 2027 LactoPro. All rights reserved.</small></footer>
-
-<script src="{{ url_for('static',filename='js/site.js') }}"></script>
-<script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("/service-worker.js")); }</script>
+<section id="about"><h2>About LactoPro</h2><p>A sunrise-inspired nutrition brand.</p></section>
+<footer>© 2026 LactoPro. All rights reserved.</footer>
 </body>
 </html>
