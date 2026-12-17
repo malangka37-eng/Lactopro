@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "LactoPro",
+  "short_name": "LactoPro",
+  "description": "LactoPro Official Website and App",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#102b46",
+  "theme_color": "#102b46",
+  "icons": [
+    {
+      "src": "/static/images/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

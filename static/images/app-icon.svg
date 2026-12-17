@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="100" fill="#102b46"/>
+<circle cx="256" cy="245" r="125" fill="#e8b85b"/>
+<path d="M105 330 Q256 100 407 330 Z" fill="#fff0cc"/>
+<path d="M130 350 Q256 220 382 350" fill="none" stroke="#e8b85b" stroke-width="18"/>
+<text x="256" y="420" text-anchor="middle" font-size="55" font-weight="bold" fill="white">LactoPro</text>
+</svg>
